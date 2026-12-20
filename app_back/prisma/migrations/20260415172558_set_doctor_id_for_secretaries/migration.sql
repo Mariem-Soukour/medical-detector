@@ -1,0 +1,1 @@
+UPDATE "Secretary" SET "doctorId" = 'cmmyzk0xs000793lqk6ajsvnx' WHERE "doctorId" IS NULL;

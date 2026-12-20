@@ -1,0 +1,21 @@
+# Frontend dependencies
+node_modules/
+
+# Build output
+.next/
+out/
+.cache/
+.turbo/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor files
+.vscode/
+.idea/

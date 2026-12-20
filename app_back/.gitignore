@@ -1,0 +1,21 @@
+# Backend dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Generated Prisma client
+generated/
+
+# Editor files
+.vscode/
+.idea/

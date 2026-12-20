@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-600 antialiased;
+    background-image: 
+      radial-gradient(circle at 90% 10%, rgba(20, 184, 166, 0.04) 0%, transparent 40%),
+      radial-gradient(circle at 10% 80%, rgba(14, 165, 233, 0.03) 0%, transparent 40%);
+    scroll-behavior: smooth;
+  }
+}
+
+/* ==================== PREMIUM ANIMATIONS (MEDIXIO STYLE) ==================== */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.3; }
+}
+
+/* Float animation lil badge mta3 IA Diagnostic */
+@keyframes floatAnimation {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* Slide animation lil badge mta3 Ordonnance Envoyée */
+@keyframes slideInOut {
+  0%, 100% { transform: translateX(-10px); opacity: 0.8; }
+  50% { transform: translateX(5px); opacity: 1; }
+}
+
+/* classes mta3 el te7rik */
+.animate-fade-up {
+  opacity: 0;
+  animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.glow-bg {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.animate-float-badge {
+  animation: floatAnimation 3.5s ease-in-out infinite;
+}
+
+.animate-slide-badge {
+  animation: slideInOut 4s ease-in-out infinite;
+}
+
+/* Delay Helpers lil entrées mta3 el site */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+
+/* ==================== COMPONENTS STYLES ==================== */
+@layer components {
+  /* Cards features premium light */
+  .mdx-card {
+    @apply bg-white border border-slate-100 rounded-[22px] p-6 shadow-[0_4px_30px_rgba(0,0,0,0.01)]
+           transition-all duration-300 hover:shadow-[0_12px_40px_rgba(20,184,166,0.06)] 
+           hover:border-teal-500/20 hover:-translate-y-1;
+  }
+  
+  /* Role Selection Boxes */
+  .mdx-role-box {
+    @apply bg-white border border-slate-100 rounded-[24px] p-8 shadow-xs
+           transition-all duration-300 hover:border-teal-500/30;
+  }
+  
+  /* Buttons styles */
+  .btn-mdx-primary {
+    @apply bg-teal-500 text-white font-bold px-7 py-3.5 rounded-xl
+           hover:bg-teal-600 transition-all duration-200 active:scale-95 
+           shadow-md shadow-teal-500/10 text-center flex items-center justify-center gap-2;
+  }
+  
+  .btn-mdx-secondary {
+    @apply bg-white border border-slate-200 text-slate-800 font-semibold px-7 py-3.5 
+           rounded-xl hover:bg-slate-50 hover:border-slate-300 transition-all text-center;
+  }
+  @layer components {
+  .sidebar-gradient {
+    @apply bg-gradient-to-b from-teal-600 to-blue-700;
+  }
+}
+}

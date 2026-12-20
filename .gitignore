@@ -1,0 +1,47 @@
+# Node package directories
+node_modules/
+**/node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Dependency directories
+.pnpm-store/
+
+# Environment files
+.env
+.env.*
+
+# Build outputs
+dist/
+build/
+.out/
+.next/
+coverage/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Prisma generated client and temporary files
+**/generated/
+**/*.db
+
+# Application-specific
+app_front/.next/
+app_front/out/
+app_front/.turbo/
+app_back/dist/
+app_back/uploads/
+
+# Misc
+*.tgz
